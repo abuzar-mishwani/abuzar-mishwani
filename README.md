@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/abuzar-mishwani/abuzar-mishwani/main/assets/profile.png" alt="Abu Zar Mishwani profile card" width="100%" />
+<img src="assets/profile.png" alt="Abu Zar Mishwani profile card" width="100%" />
 
 <br>
 
